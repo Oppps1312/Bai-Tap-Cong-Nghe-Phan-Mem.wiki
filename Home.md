@@ -8,6 +8,7 @@ Hướng dẫn sử dụng github desktop:
 https://www.youtube.com/playlist?list=PLsfLgp1K1xQ7TrAyHORNVj2HCErk_wPS8
 
 CÔNG VIỆC CẦN LÀM:
+
 1- Tập làm quen giao diện github desktop.
 
 2- Mỗi thành viên tạo 1 branch trên github theo tên mình.
